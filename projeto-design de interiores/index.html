@@ -1,0 +1,492 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+
+<!-- ===== SEO ===== -->
+<title>Café — Nova forma de vender | Estratégia de Vendas</title>
+<meta name="description" content="Apresentação digital interativa do projeto de estratégia de vendas Café: público-alvo, experiência comercial, planos de assinatura, organização do atendimento e acompanhamento de resultados.">
+<meta name="keywords" content="estratégia de vendas, café, assinatura, portfólio administrativo, Anna Luiza Miranda Araújo, Jovem Aprendiz Administrativo">
+<meta name="author" content="Anna Luiza Miranda Araújo">
+<meta name="robots" content="index, follow">
+
+<!-- ===== Compartilhamento ===== -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Café — Nova forma de vender | Estratégia de Vendas">
+<meta property="og:description" content="Apresentação digital interativa: estratégia de vendas por assinatura de café, do público-alvo ao acompanhamento de resultados.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#FDECDA">
+
+<!-- ===== Favicon ===== -->
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+
+<!-- ===== Tipografia ===== -->
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<noscript>
+  <style>
+    .preloader{display:none!important}
+    #deck{position:static!important}
+    .slide{position:relative!important;opacity:1!important;visibility:visible!important;pointer-events:auto!important;height:auto!important;min-height:100vh!important;overflow:hidden!important}
+    .slide__inner{transform:none!important;opacity:1!important}
+    [data-reveal]{opacity:1!important;transform:none!important}
+    .deco{opacity:1!important;transform:none!important}
+    .topbar,.dots,.pagenum,.navbtns,.progress{display:none!important}
+  </style>
+</noscript>
+
+<!-- ================= PRÉ-CARREGAMENTO ================= -->
+<div class="preloader" id="preloader" aria-hidden="true">
+  <div class="preloader__inner">
+    <span class="preloader__word" aria-hidden="true">
+      <span>C</span><span>a</span><span>f</span><span>é</span>
+    </span>
+    <span class="preloader__tag">Nova forma de vender</span>
+    <span class="preloader__bar"><i></i></span>
+  </div>
+</div>
+
+<!-- ================= BARRA DE PROGRESSO ================= -->
+<div class="progress" aria-hidden="true"><span id="progressFill"></span></div>
+
+<!-- ================= BARRA SUPERIOR ================= -->
+<header class="topbar">
+  <a class="brand" href="#capa" data-goto="0">
+    <svg class="brand__bean" viewBox="0 0 24 24" aria-hidden="true">
+      <ellipse cx="12" cy="12" rx="6.6" ry="9.4" transform="rotate(-38 12 12)"/>
+      <path d="M7.8 17.6C9.7 13.9 14.1 9.9 16.1 6.4" fill="none"/>
+    </svg>
+    <span class="brand__text">Café<em>· Estratégia de vendas</em></span>
+  </a>
+
+  <div class="topbar__right">
+    <span class="counter" aria-hidden="true"><b id="counterNow">01</b><i>/</i><span id="counterTotal">06</span></span>
+    <button class="menu-btn" id="menuBtn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu de páginas">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- ================= INDICADOR LATERAL ================= -->
+<nav class="dots" aria-label="Navegação por páginas">
+  <ul>
+    <li><a href="#capa" data-goto="0"><i></i><span>Capa</span></a></li>
+    <li><a href="#introducao" data-goto="1"><i></i><span>Introdução</span></a></li>
+    <li><a href="#objetivos" data-goto="2"><i></i><span>Objetivos</span></a></li>
+    <li><a href="#desenvolvimento" data-goto="3"><i></i><span>Desenvolvimento</span></a></li>
+    <li><a href="#ferramentas" data-goto="4"><i></i><span>Ferramentas</span></a></li>
+    <li><a href="#resultados" data-goto="5"><i></i><span>Resultados</span></a></li>
+  </ul>
+</nav>
+
+<!-- ================= NUMERAÇÃO DA PÁGINA ================= -->
+<div class="pagenum" aria-live="polite">
+  <span class="pagenum__now" id="pageNum">01</span>
+  <span class="pagenum__rule" aria-hidden="true"></span>
+  <span class="pagenum__label" id="pageLabel">Capa</span>
+</div>
+
+<!-- ================= BOTÕES AVANÇAR / VOLTAR ================= -->
+<div class="navbtns">
+  <button class="navbtn" id="prevBtn" aria-label="Voltar para a página anterior" disabled>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 14.5 12 8.5l6 6" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+  <button class="navbtn navbtn--next" id="nextBtn" aria-label="Avançar para a próxima página">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9.5 12 15.5l6-6" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  </button>
+</div>
+
+<!-- ================= APRESENTAÇÃO ================= -->
+<main id="deck">
+
+  <!-- ============ 01 · CAPA ============ -->
+  <section class="slide slide--capa" id="capa" data-label="Capa" aria-label="Página 1 — Capa">
+    <div class="capa__photo">
+      <img src="assets/img/capa-xicara.jpg" alt="Xícara de café fresco sobre grãos e saco de juta" decoding="async">
+      <span class="capa__veil" aria-hidden="true"></span>
+    </div>
+
+    <div class="capa__panel" aria-hidden="true">
+      <img class="deco deco--ramo" src="assets/img/capa-ramo.png" alt="">
+      <span class="capa__ring"></span>
+    </div>
+
+    <div class="slide__inner capa__inner">
+      <div class="capa__card" data-reveal style="--d:.15s">
+        <p class="eyebrow">Projeto de estratégia de vendas</p>
+        <h1 class="capa__title">Café</h1>
+        <p class="capa__sub">Nova forma de vender</p>
+        <span class="capa__line" aria-hidden="true"></span>
+      </div>
+
+      <p class="capa__handle" data-reveal style="--d:.45s">@coffe.entregrãos</p>
+
+      <div class="capa__hint" data-reveal style="--d:.7s">
+        <span class="hint__mouse" aria-hidden="true"><i></i></span>
+        <span class="hint__text">Role para avançar</span>
+        <span class="hint__keys" aria-hidden="true">↑ ↓</span>
+      </div>
+    </div>
+
+    <span class="deco deco--grao-a" aria-hidden="true"><img src="assets/img/graos-grao1.png" alt=""></span>
+    <span class="deco deco--grao-b" aria-hidden="true"><img src="assets/img/graos-grao3.png" alt=""></span>
+    <span class="deco deco--po" aria-hidden="true"><img src="assets/img/po-cafe-peq.png" alt=""></span>
+  </section>
+
+  <!-- ============ 02 · INTRODUÇÃO ============ -->
+  <section class="slide" id="introducao" data-label="Introdução" aria-label="Página 2 — Introdução">
+    <div class="slide__inner grid-intro">
+      <div class="intro__text">
+        <p class="eyebrow" data-reveal style="--d:.1s">01 · Introdução</p>
+        <h2 class="title" data-reveal style="--d:.2s">Uma nova forma<br>de vender café</h2>
+        <p class="lead" data-reveal style="--d:.32s">
+          Este projeto apresenta uma <strong>estratégia de vendas</strong> para o mercado de café:
+          uma proposta de assinatura que aproxima a marca do cliente por meio de canais digitais,
+          da escolha do produto até a entrega.
+        </p>
+        <p class="lead lead--muted" data-reveal style="--d:.42s">
+          A marca atende quem consome café no dia a dia e transforma a compra em uma experiência
+          simples, organizada e com acompanhamento constante.
+        </p>
+
+        <div class="flow" data-reveal style="--d:.55s">
+          <p class="flow__label">Experiência comercial</p>
+          <ol class="flow__list">
+            <li>
+              <span class="flow__num">1</span>
+              <div><b>Descoberta</b><p>O cliente conhece a empresa por meio das redes sociais.</p></div>
+            </li>
+            <li>
+              <span class="flow__num">2</span>
+              <div><b>Compra</b><p>A compra é realizada pelo site da empresa.</p></div>
+            </li>
+            <li>
+              <span class="flow__num">3</span>
+              <div><b>Entrega</b><p>Recebe o café no endereço solicitado.</p></div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <aside class="intro__aside">
+        <figure class="photo photo--offset" data-reveal style="--d:.3s">
+          <img src="assets/img/barista-preparo.jpg" alt="Barista preparando o café no porta-filtro" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="card card--green" data-reveal style="--d:.45s">
+          <h3 class="card__title">Público-Alvo</h3>
+          <ul class="bullets">
+            <li>Pessoas que consomem café diariamente</li>
+            <li>Trabalhadores e estudantes</li>
+            <li>Empresas e escritórios</li>
+            <li>Pessoas que gostam de presentear</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <span class="deco deco--po-top" aria-hidden="true"><img src="assets/img/po-cafe.png" alt=""></span>
+    <span class="deco deco--grao-c" aria-hidden="true"><img src="assets/img/graos-grao2.png" alt=""></span>
+    <span class="deco deco--folha-a" aria-hidden="true"><img src="assets/img/folha-1.png" alt=""></span>
+  </section>
+
+  <!-- ============ 03 · OBJETIVOS ============ -->
+  <section class="slide" id="objetivos" data-label="Objetivos" aria-label="Página 3 — Objetivos">
+    <div class="slide__inner grid-obj">
+      <header class="sec-head">
+        <p class="eyebrow" data-reveal style="--d:.1s">02 · Objetivos</p>
+        <h2 class="title" data-reveal style="--d:.2s">Objetivos do projeto</h2>
+      </header>
+
+      <div class="obj__geral card card--green" data-reveal style="--d:.32s">
+        <p class="card__kicker">Objetivo geral</p>
+        <p class="obj__statement">
+          Propor uma nova forma de vender café por meio de <b>planos de assinatura</b>,
+          organizando toda a jornada do cliente — do primeiro contato nas redes sociais
+          ao acompanhamento da pós-venda.
+        </p>
+      </div>
+
+      <div class="obj__specific" data-reveal style="--d:.44s">
+        <p class="card__kicker card__kicker--dark">Objetivos específicos</p>
+        <ol class="numlist">
+          <li><span>1</span>Apresentar o público-alvo e a experiência comercial da marca.</li>
+          <li><span>2</span>Estruturar produtos, valores e planos de assinatura.</li>
+          <li><span>3</span>Organizar as etapas de atendimento, vendas e entrega.</li>
+          <li><span>4</span>Estabelecer o relacionamento e a pós-venda com o cliente.</li>
+          <li><span>5</span>Acompanhar vendas, faturamento e satisfação dos clientes.</li>
+        </ol>
+      </div>
+
+      <div class="obj__comp" data-reveal style="--d:.56s">
+        <p class="card__kicker card__kicker--dark">Competências administrativas trabalhadas</p>
+        <ul class="chips">
+          <li>Organização</li>
+          <li>Planejamento</li>
+          <li>Atendimento ao cliente</li>
+          <li>Comunicação</li>
+          <li>Registro de informações</li>
+          <li>Análise de indicadores</li>
+          <li>Ferramentas digitais</li>
+        </ul>
+      </div>
+    </div>
+
+    <span class="deco deco--voando" aria-hidden="true"><img src="assets/img/graos-voando.png" alt=""></span>
+    <span class="deco deco--folha-b" aria-hidden="true"><img src="assets/img/folha-2.png" alt=""></span>
+    <span class="deco deco--grao-d" aria-hidden="true"><img src="assets/img/graos-grao4.png" alt=""></span>
+  </section>
+
+  <!-- ============ 04 · DESENVOLVIMENTO ============ -->
+  <section class="slide" id="desenvolvimento" data-label="Desenvolvimento" aria-label="Página 4 — Desenvolvimento">
+    <div class="slide__inner grid-dev">
+      <header class="sec-head">
+        <p class="eyebrow" data-reveal style="--d:.1s">03 · Desenvolvimento</p>
+        <h2 class="title" data-reveal style="--d:.2s">Organização do atendimento</h2>
+        <p class="lead lead--short" data-reveal style="--d:.3s">
+          O conhecimento administrativo é aplicado em etapas claras, do primeiro contato à pós-venda.
+        </p>
+      </header>
+
+      <ol class="steps" data-reveal style="--d:.4s">
+        <li class="steps__item">
+          <span class="steps__dot">1</span>
+          <div><b>Atendimento</b><p>Responde às dúvidas e apresenta os planos.</p></div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__dot">2</span>
+          <div><b>Vendas</b><p>Registra as assinaturas e os pagamentos.</p></div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__dot">3</span>
+          <div><b>Organização</b><p>Separa os produtos de cada cliente.</p></div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__dot">4</span>
+          <div><b>Entrega</b><p>Organiza os dias e horários de recebimento.</p></div>
+        </li>
+        <li class="steps__item">
+          <span class="steps__dot">5</span>
+          <div><b>Pós-venda</b><p>Acompanha a satisfação dos assinantes.</p></div>
+        </li>
+      </ol>
+
+      <aside class="dev__aside">
+        <figure class="photo" data-reveal style="--d:.34s">
+          <img src="assets/img/xicaras-latte.jpg" alt="Duas xícaras de café sobre mesa de madeira" loading="lazy" decoding="async">
+        </figure>
+
+        <div class="card card--green card--compact" data-reveal style="--d:.48s">
+          <h3 class="card__title">Relacionamento com o cliente</h3>
+          <ul class="bullets bullets--tight">
+            <li><b>Pós-venda:</b> mensagens para verificar a satisfação com o produto e a entrega.</li>
+            <li><b>Fidelização:</b> benefícios e condições especiais para clientes frequentes.</li>
+            <li><b>Contato personalizado:</b> avisos sobre novidades, promoções e compras programadas.</li>
+            <li><b>Indicações:</b> vantagens para clientes que indicarem a marca.</li>
+          </ul>
+        </div>
+      </aside>
+    </div>
+
+    <span class="deco deco--grao-e" aria-hidden="true"><img src="assets/img/graos-grao1.png" alt=""></span>
+    <span class="deco deco--splash" aria-hidden="true"><img src="assets/img/xicara-splash.png" alt=""></span>
+    <span class="deco deco--po-bottom" aria-hidden="true"><img src="assets/img/po-cafe-peq.png" alt=""></span>
+  </section>
+
+  <!-- ============ 05 · FERRAMENTAS E CONHECIMENTOS ============ -->
+  <section class="slide" id="ferramentas" data-label="Ferramentas" aria-label="Página 5 — Ferramentas e conhecimentos">
+    <div class="slide__inner grid-ferr">
+      <header class="sec-head sec-head--row">
+        <div>
+          <p class="eyebrow" data-reveal style="--d:.1s">04 · Ferramentas e conhecimentos</p>
+          <h2 class="title" data-reveal style="--d:.2s">Produtos, planos e estratégias</h2>
+        </div>
+        <p class="lead lead--short" data-reveal style="--d:.3s">
+          Métodos comerciais, ferramentas administrativas e conhecimentos colocados em prática.
+        </p>
+      </header>
+
+      <div class="ferr__cols">
+        <!-- Coluna 1: produtos -->
+        <div class="ferr__col card" data-reveal style="--d:.38s">
+          <h3 class="col__title">Produtos e valores</h3>
+          <ul class="prices">
+            <li><div><b>Café pequeno 250g</b><span>R$ 15,00</span></div></li>
+            <li><div><b>Café médio 500g</b><span>R$ 20,00</span></div></li>
+            <li><div><b>Café grande 1k</b><span>R$ 30,00</span></div></li>
+          </ul>
+          <div class="thumbs">
+            <img src="assets/img/produto-pecas.jpg" alt="Embalagem de café" loading="lazy" decoding="async">
+            <img src="assets/img/produto-presentes.jpg" alt="Kit presente de café" loading="lazy" decoding="async">
+            <img src="assets/img/produto-escritorio.jpg" alt="Café no escritório" loading="lazy" decoding="async">
+          </div>
+        </div>
+
+        <!-- Coluna 2: planos -->
+        <div class="ferr__col ferr__col--plans" data-reveal style="--d:.48s">
+          <h3 class="col__title col__title--plain">Planos de assinatura</h3>
+          <div class="plans">
+            <article class="plan">
+              <header><b>1. Plano Mensal Basic</b><span class="plan__price">R$ 89,00</span></header>
+              <ul>
+                <li>1 café à escolha (250g ou 500g)</li>
+                <li>1 xícara exclusiva</li>
+              </ul>
+            </article>
+            <article class="plan plan--destaque">
+              <header><b>2. Plano Mensal Médio</b><span class="plan__price">R$ 129,99</span></header>
+              <ul>
+                <li>2 cafés à escolha (250g ou 500g)</li>
+                <li>1 xícara exclusiva</li>
+                <li>1 caixa de cápsulas (6 unidades)</li>
+              </ul>
+            </article>
+            <article class="plan">
+              <header><b>3. Plano Anual Pro Master</b><span class="plan__price">R$ 890,00 <i>em até 10x</i></span></header>
+              <ul>
+                <li>3 cafés à escolha (500g ou 1k)</li>
+                <li>2 xícaras exclusivas</li>
+                <li>2 caixas de cápsulas (6 unidades)</li>
+              </ul>
+            </article>
+          </div>
+          <p class="plans__note">Entrega mensal de grãos e pacotes pré-pagos de bebidas para clientes fiéis.</p>
+        </div>
+
+        <!-- Coluna 3: estratégias -->
+        <div class="ferr__col card card--green ferr__col--estr" data-reveal style="--d:.58s">
+          <h3 class="col__title col__title--onGreen">Estratégias comerciais</h3>
+          <ol class="estr">
+            <li><span>1</span>Venda por assinatura</li>
+            <li><span>2</span>Venda personalizada</li>
+            <li><span>3</span>Programa de fidelidade</li>
+            <li><span>4</span>Venda corporativa</li>
+            <li><span>5</span>Indicação premiada</li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="ferr__tools" data-reveal style="--d:.66s">
+        <p class="ferr__tools-label">Ferramentas e conhecimentos</p>
+        <ul class="chips chips--tools">
+          <li>Planilha de monitoramento</li>
+          <li>WhatsApp</li>
+          <li>Redes sociais</li>
+          <li>Site da empresa</li>
+          <li>Pesquisas de satisfação</li>
+        </ul>
+      </div>
+    </div>
+
+    <span class="deco deco--grao-f" aria-hidden="true"><img src="assets/img/graos-grao3.png" alt=""></span>
+    <span class="deco deco--espalhados" aria-hidden="true"><img src="assets/img/graos-espalhados.png" alt=""></span>
+  </section>
+
+  <!-- ============ 06 · RESULTADOS E CONCLUSÃO ============ -->
+  <section class="slide" id="resultados" data-label="Resultados" aria-label="Página 6 — Resultados e conclusão">
+    <div class="slide__inner grid-res">
+      <header class="sec-head">
+        <p class="eyebrow" data-reveal style="--d:.1s">05 · Resultados e conclusão</p>
+        <h2 class="title" data-reveal style="--d:.2s">Acompanhamento dos resultados</h2>
+        <p class="lead lead--short" data-reveal style="--d:.3s">
+          O ciclo da estratégia se fecha com a medição de vendas e de satisfação:
+          o que é medido pode melhorar continuamente.
+        </p>
+      </header>
+
+      <div class="res__body">
+        <div class="res__metrics">
+          <article class="metric card" data-reveal style="--d:.38s">
+            <h3>Número de assinaturas vendidas</h3>
+            <ul>
+              <li><b>Cálculo:</b> somar a quantidade de novos planos contratados durante o mês.</li>
+              <li><b>Monitoramento:</b> registrar diariamente as vendas em uma planilha e comparar os resultados mensalmente.</li>
+            </ul>
+          </article>
+
+          <article class="metric card" data-reveal style="--d:.46s">
+            <h3>Faturamento mensal</h3>
+            <ul>
+              <li><b>Cálculo:</b> somar o valor de todas as mensalidades recebidas.</li>
+              <li><b>Monitoramento:</b> acompanhar os pagamentos e registrar o total arrecadado ao final de cada mês.</li>
+            </ul>
+          </article>
+
+          <article class="metric card" data-reveal style="--d:.54s">
+            <h3>Quantidade de assinaturas</h3>
+            <ul>
+              <li>Contabilizar os planos vendidos mensalmente.</li>
+              <li>Acompanhar o crescimento de clientes.</li>
+              <li>Identificar o plano mais escolhido.</li>
+            </ul>
+          </article>
+
+          <article class="metric card" data-reveal style="--d:.62s">
+            <h3>Satisfação dos clientes</h3>
+            <ul>
+              <li>Pesquisas pelo WhatsApp.</li>
+              <li>Avaliação dos produtos e entregas.</li>
+              <li>Opiniões e sugestões dos clientes.</li>
+            </ul>
+          </article>
+        </div>
+
+        <aside class="res__feedback" data-reveal style="--d:.5s">
+          <div class="phones">
+            <img class="phones__a" src="assets/img/whatsapp-esq.png" alt="Conversa de pesquisa de satisfação no WhatsApp" loading="lazy" decoding="async">
+            <img class="phones__b" src="assets/img/whatsapp-dir.png" alt="Resposta positiva do cliente no WhatsApp" loading="lazy" decoding="async">
+          </div>
+          <blockquote class="quote">
+            <p>“Amei fazer parte do Clube do Café!”</p>
+            <cite>Feedback recebido no acompanhamento pós-venda</cite>
+          </blockquote>
+        </aside>
+      </div>
+
+      <footer class="res__closing" data-reveal style="--d:.72s">
+        <div class="res__thanks">
+          <p class="res__obrigado">Obrigado pela atenção!</p>
+          <p class="capa__handle capa__handle--static">@coffe.entregrãos</p>
+        </div>
+      </footer>
+    </div>
+
+    <span class="deco deco--saco" aria-hidden="true"><img src="assets/img/saco-derramado.png" alt=""></span>
+    <span class="deco deco--grao-g" aria-hidden="true"><img src="assets/img/graos-grao2.png" alt=""></span>
+  </section>
+
+</main>
+
+<!-- ================= MENU DE PÁGINAS ================= -->
+<div class="menu" id="menu" role="dialog" aria-modal="true" aria-label="Menu de páginas" aria-hidden="true">
+  <div class="menu__panel">
+    <button class="menu__close" id="menuClose" aria-label="Fechar menu">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke-width="2" stroke-linecap="round"/></svg>
+    </button>
+
+    <p class="eyebrow menu__eyebrow">Apresentação · 6 páginas</p>
+
+    <ol class="menu__list">
+      <li><a href="#capa" data-goto="0"><span class="menu__num">01</span><span class="menu__name">Capa</span></a></li>
+      <li><a href="#introducao" data-goto="1"><span class="menu__num">02</span><span class="menu__name">Introdução</span></a></li>
+      <li><a href="#objetivos" data-goto="2"><span class="menu__num">03</span><span class="menu__name">Objetivos</span></a></li>
+      <li><a href="#desenvolvimento" data-goto="3"><span class="menu__num">04</span><span class="menu__name">Desenvolvimento</span></a></li>
+      <li><a href="#ferramentas" data-goto="4"><span class="menu__num">05</span><span class="menu__name">Ferramentas e conhecimentos</span></a></li>
+      <li><a href="#resultados" data-goto="5"><span class="menu__num">06</span><span class="menu__name">Resultados e conclusão</span></a></li>
+    </ol>
+
+    <footer class="menu__foot">
+      <span>Café · Nova forma de vender</span>
+      <span>Projeto de portfólio — Anna Luiza Miranda Araújo</span>
+    </footer>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
